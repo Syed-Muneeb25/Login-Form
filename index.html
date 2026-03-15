@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Syed Muhammad Muneeb | 76239</title>
+
+   <style>
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); 
+    margin: 0;
+    padding: 0;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 40px;
+    color: #e6f4ff; 
+}
+
+/* Form container */
+.label-above {
+    max-width: 480px;
+    margin: 40px auto;
+    padding: 32px;
+    background-color: #e8f4ff; 
+    border: 1px solid #b3d9ff;
+    border-radius: 10px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.25);
+}
+
+/* Each label/input pair */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+/* Labels above their fields */
+.form-group label {
+    font-weight: bold;
+    margin-bottom: 6px;
+    color: #1a3d5d;
+}
+
+/* Input fields */
+.form-group input {
+    padding: 10px 12px;
+    font-size: 1rem;
+    border: 1px solid #99c2ff;
+    border-radius: 5px;
+    outline: none;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-group input:focus {
+    border-color: #007BFF;
+    box-shadow: 0 0 5px rgba(0,123,255,0.5);
+}
+
+/* Error messages — hidden by default */
+.error-text {
+    margin-top: 6px;
+    font-size: 0.875rem;
+    color: #d93025;
+    display: none;
+}
+
+/* Submit button */
+button[type="submit"] {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: #fff;
+    background-color: #007BFF;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+button[type="submit"]:hover {
+    background-color: #0056b3;
+    transform: translateY(-1px);
+}
+</style>
+
+</head>
+
+<body>
+    <h1>Student Sign-in Form</h1>
+<form id="myBigForm" class="label-above">
+   <div class="form-group">
+      <label for="firstName">First Name:</label>
+      <input type="text" id="firstName" name="firstName" placeholder="e.g., John" required>
+      <span id="firstNameError" class="error-text">First name is required.</span>
+   </div>
+
+   <div class="form-group">
+      <label for="lastName">Last Name:</label>
+      <input type="text" id="lastName" name="lastName" placeholder="e.g., Smith" required>
+      <span id="lastNameError" class="error-text">Last name is required.</span>
+   </div>
+
+   <div class="form-group">
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" placeholder="e.g., [email protected]" required>
+      <span id="emailError" class="error-text">Please enter a valid email address.</span>
+   </div>
+
+   <div class="form-group">
+       <label for="password">Password:</label>
+       <input type="password" id="password" name="password" placeholder="Enter your password" required>
+       <span id="passwordError" class="error-text">Password must be at least 8 characters.</span>
+   </div>
+
+   <div class="form-group">
+        <label for="studentId">Student ID:</label>
+        <input type="number" id="studentId" name="studentId" placeholder="5-digit ID (10000-99999)" required>
+        <span id="studentIdError" class="error-text">ID must be in range 10000-99999</span>
+   </div>
+
+   <button type="submit">Submit</button>
+</form>
+
+<script src="forms-intro.js"></script>
+
+</body>
+
+</html>
